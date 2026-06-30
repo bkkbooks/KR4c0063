@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR4c0063/v1
+canonical_location: https://kanripo.org/bkk/KR4c0063/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 絳守居園池記
+  date: '2015-08-24 23:48:09.929736'
+  source:
+    repository: kanripo
+    path: KR4c0063
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4c0063_000.yaml, hash: 'sha256:92a96508d432e4a948d06b20705635100cb56216bee2a3bc7e4a52b747850ea5'}
+  - {seq: 1, filename: KR4c0063_001.yaml, hash: 'sha256:59a35574ace5308624faee074a134239e1676ac3e44b8c6b451bab249f7bf746'}
+  - {seq: 2, filename: KR4c0063_002.yaml, hash: 'sha256:68294b3842675de8ba5b327ed6bd76b0bde6725fd99b4a35ba162b5b31c7a589'}
+  - {seq: 3, filename: KR4c0063_003.yaml, hash: 'sha256:80c89c3a2a5da9f733aad3976f1c5da27c9d26c16ee18412f3f03c5f5781ab21'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4c0063_000.markers.yaml, hash: 'sha256:d58dc77f1b49ea8c7a3b2f8d4703dfba93c06a4e48e9e447d4fc86b5eecd5ab5'}
+  - {seq: 1, role: markers, filename: assets/KR4c0063_001.markers.yaml, hash: 'sha256:ba7fce1c8ec394756dc118d97160c57ea8c3167023cd4a9300fe3698b8097627'}
+  - {seq: 2, role: markers, filename: assets/KR4c0063_002.markers.yaml, hash: 'sha256:7704d77d2269984acff2aa4443b0c1bec6404d77b4614415ecbd70e61eb8f756'}
+  - {seq: 3, role: markers, filename: assets/KR4c0063_003.markers.yaml, hash: 'sha256:3c41e868380c620d7b0cdabec364225de5664215b0521b225de817deca135bd2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4c0063_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 446
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4c0063_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 6240
+  label: 絳守居園池記
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4c0063_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 1913
+  label: 補注
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4c0063_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 780
+  label: 附録
+  type: section
+  level: 1
+hash: sha256:2f8c8660616811ee1ee52ec27927d655806700ec4b8b49d8b3d05ab376afd8d4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
